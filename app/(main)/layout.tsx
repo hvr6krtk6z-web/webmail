@@ -198,7 +198,7 @@ async function liteMetadata(): Promise<Metadata> {
       telephone: false,
     },
     icons: {
-      icon: withBasePath("/branding/Bulwark_Favicon.svg"),
+      icon: withBasePath("/branding/dd-icon-tile.png"),
       apple: withBasePath("/apple-touch-icon.png"),
     },
   };
